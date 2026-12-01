@@ -6,12 +6,13 @@ import { MiniWord } from './mini-word/mini-word';
 import { RainbowDemo } from './rainbow/rainbow-demo';
 import { TodoComponent } from './todo/todo';
 import { WeekTodo } from './week-todo/week-todo';
+import { Toast } from './toast/toast';
 
 type Page = 'color' | 'ttc' | 'cv' | 'mini-word' | 'rainbow' | 'todo' | 'week-todo';
 
 @Component({
   selector: 'app-root',
-  imports: [Color, Ttc, CvComponent, MiniWord, RainbowDemo, TodoComponent, WeekTodo],
+  imports: [Color, Ttc, CvComponent, MiniWord, RainbowDemo, TodoComponent, WeekTodo, Toast],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })

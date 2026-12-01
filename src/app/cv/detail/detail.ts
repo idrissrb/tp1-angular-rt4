@@ -1,5 +1,6 @@
-import { Component, input } from '@angular/core';
+import { Component, inject, input } from '@angular/core';
 import { Cv } from '../model/cv';
+import { EmbaucheService } from '../services/embauche.service';
 
 @Component({
   selector: 'app-detail',
@@ -19,6 +20,9 @@ import { Cv } from '../model/cv';
           <li class="list-group-item">Cin : {{ cv().cin }}</li>
         </ul>
       </div>
+      <div class="card-footer">
+        <button class="btn btn-primary" (click)="embaucher()">embaucher</button>
+      </div>
     </div>
   `,
   styles: `
@@ -26,5 +30,11 @@ import { Cv } from '../model/cv';
   `,
 })
 export class Detail {
+  private embaucheService = inject(EmbaucheService);
+
   cv = input.required<Cv>();
+
+  embaucher() {
+    this.embaucheService.embaucher(this.cv());
+  }
 }
