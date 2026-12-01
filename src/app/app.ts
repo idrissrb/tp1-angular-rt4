@@ -5,12 +5,13 @@ import { CvComponent } from './cv/cv/cv';
 import { MiniWord } from './mini-word/mini-word';
 import { RainbowDemo } from './rainbow/rainbow-demo';
 import { TodoComponent } from './todo/todo';
+import { WeekTodo } from './week-todo/week-todo';
 
-type Page = 'color' | 'ttc' | 'cv' | 'mini-word' | 'rainbow' | 'todo';
+type Page = 'color' | 'ttc' | 'cv' | 'mini-word' | 'rainbow' | 'todo' | 'week-todo';
 
 @Component({
   selector: 'app-root',
-  imports: [Color, Ttc, CvComponent, MiniWord, RainbowDemo, TodoComponent],
+  imports: [Color, Ttc, CvComponent, MiniWord, RainbowDemo, TodoComponent, WeekTodo],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
@@ -22,6 +23,7 @@ export class App {
     { id: 'mini-word', label: 'Mini word' },
     { id: 'rainbow', label: 'Rainbow' },
     { id: 'todo', label: 'Todo' },
+    { id: 'week-todo', label: 'Week Todo' },
   ];
 
   /** Page affichée */
