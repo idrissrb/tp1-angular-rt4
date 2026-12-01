@@ -1,0 +1,17 @@
+<h3>Exercice 1 : Color</h3>
+
+<div class="color-box mb-3" [style.backgroundColor]="color()">
+  Ma couleur est : {{ color() }}
+</div>
+
+<input
+  #colorInput
+  type="text"
+  class="form-control mb-2"
+  placeholder="Tapez une couleur (red, #ff0000, ...)"
+  (keyup)="changeColor(colorInput.value)"
+/>
+
+<button class="btn btn-secondary" (click)="reset(colorInput)">
+  Couleur par défaut
+</button>

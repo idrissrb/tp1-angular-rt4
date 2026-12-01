@@ -1,8 +1,26 @@
 <nav class="navbar navbar-expand bg-body-tertiary border rounded mb-4 px-3">
   <span class="navbar-brand">CvTech</span>
+  <ul class="navbar-nav flex-wrap">
+    @for (p of pages; track p.id) {
+      <li class="nav-item">
+        <button
+          type="button"
+          class="nav-link btn btn-link"
+          [class.active]="page() === p.id"
+          (click)="page.set(p.id)"
+        >
+          {{ p.label }}
+        </button>
+      </li>
+    }
+  </ul>
 </nav>
 
-<main></main>
+<main>
+  @switch (page()) {
+    @case ('color') { <app-color /> }
+  }
+</main>
 
 <hr class="mt-5" />
 <footer class="mb-4"><h4>Footer</h4></footer>
