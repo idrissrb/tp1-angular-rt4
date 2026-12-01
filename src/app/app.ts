@@ -3,12 +3,13 @@ import { Color } from './color/color';
 import { Ttc } from './ttc/ttc';
 import { CvComponent } from './cv/cv/cv';
 import { MiniWord } from './mini-word/mini-word';
+import { RainbowDemo } from './rainbow/rainbow-demo';
 
-type Page = 'color' | 'ttc' | 'cv' | 'mini-word';
+type Page = 'color' | 'ttc' | 'cv' | 'mini-word' | 'rainbow';
 
 @Component({
   selector: 'app-root',
-  imports: [Color, Ttc, CvComponent, MiniWord],
+  imports: [Color, Ttc, CvComponent, MiniWord, RainbowDemo],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
@@ -18,6 +19,7 @@ export class App {
     { id: 'color', label: 'Color' },
     { id: 'ttc', label: 'TTC' },
     { id: 'mini-word', label: 'Mini word' },
+    { id: 'rainbow', label: 'Rainbow' },
   ];
 
   /** Page affichée */
