@@ -26,3 +26,15 @@ Puis ouvrir http://localhost:4200 et naviguer via la barre de menu.
 | 7 | TodoService, modèle Todo et composant | `src/app/todo` |
 | 8 | WeekTodo (DI hiérarchique : un TodoService par colonne) | `src/app/week-todo` |
 | 9 | CvService, EmbaucheService, liste des embauchés et toast de budget | `src/app/cv/services`, `src/app/cv/embauche`, `src/app/toast` |
+
+## Équipe
+
+| Membre (GitHub) | Travail |
+|-----------------|---------|
+| [@RayenGuedrii](https://github.com/RayenGuedrii) | Exercices 1 et 2 |
+| [@faressjebali](https://github.com/faressjebali) | Exercice 3 |
+| [@khalilchikhaoui00](https://github.com/khalilchikhaoui00) | Exercices 4 et 5 |
+| [@Ala-Bouzidi](https://github.com/Ala-Bouzidi) | Exercice 6 |
+| [@exotic-zenith](https://github.com/exotic-zenith) | Exercice 7 |
+| [@dhiyalakhdhar](https://github.com/dhiyalakhdhar) | Exercice 8 |
+| [@idrissrb](https://github.com/idrissrb) | Initialisation du projet et exercice 9 |
