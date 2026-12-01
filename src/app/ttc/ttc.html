@@ -1,0 +1,30 @@
+<h3>Exercice 2 : Calcul du prix TTC</h3>
+
+<div class="row g-3 mb-3">
+  <div class="col-md-4">
+    <label class="form-label" for="quantite">Quantité</label>
+    <input id="quantite" type="number" min="1" class="form-control" [(ngModel)]="quantite" />
+  </div>
+  <div class="col-md-4">
+    <label class="form-label" for="prix">Prix unitaire HT</label>
+    <input id="prix" type="number" min="0" class="form-control" [(ngModel)]="prix" />
+  </div>
+  <div class="col-md-4">
+    <label class="form-label" for="tva">TVA (%)</label>
+    <input id="tva" type="number" min="0" class="form-control" [(ngModel)]="tva" />
+  </div>
+</div>
+
+<ul class="list-group">
+  <li class="list-group-item">Prix unitaire TTC : {{ prixUnitaireTtc().toFixed(3) }}</li>
+  <li class="list-group-item">Total TTC sans remise : {{ totalSansRemise().toFixed(3) }}</li>
+  <li class="list-group-item">
+    Remise : {{ remise() }}%
+    @if (remise() > 0) {
+      (- {{ montantRemise().toFixed(3) }})
+    }
+  </li>
+  <li class="list-group-item list-group-item-success fw-bold">
+    Total TTC à payer : {{ total().toFixed(3) }}
+  </li>
+</ul>
