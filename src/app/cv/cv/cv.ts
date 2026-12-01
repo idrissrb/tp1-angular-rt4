@@ -12,7 +12,7 @@ import { Detail } from '../detail/detail';
   selector: 'app-cv',
   imports: [Liste, Detail],
   template: `
-    <h3>Exercice 3 : CvTech</h3>
+    <h3>Exercices 3 et 5 : CvTech</h3>
     <div class="row g-3">
       <div class="col-md-6">
         <app-liste [cvs]="cvs()" [selectedCv]="selectedCv()" (selectCv)="onSelectCv($event)" />
