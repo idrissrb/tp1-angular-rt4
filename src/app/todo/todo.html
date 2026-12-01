@@ -1,0 +1,28 @@
+@if (title()) {
+  <h6 class="text-center">{{ title() }}</h6>
+}
+
+<div class="mb-2">
+  <label class="form-label small mb-0">name</label>
+  <input type="text" class="form-control form-control-sm" [(ngModel)]="todo.name" />
+</div>
+<div class="mb-2">
+  <label class="form-label small mb-0">content</label>
+  <input type="text" class="form-control form-control-sm" [(ngModel)]="todo.content" />
+</div>
+<button class="btn btn-primary btn-sm" (click)="addTodo()">add</button>
+<button class="btn btn-outline-secondary btn-sm ms-1" (click)="logTodos()">log</button>
+
+<ul class="list-group mt-2">
+  @for (t of todos(); track $index) {
+    <li class="list-group-item d-flex justify-content-between align-items-start">
+      <div>
+        <div class="fw-bold">{{ t.name }}</div>
+        <small>{{ t.content }}</small>
+      </div>
+      <button class="btn btn-danger btn-sm" (click)="deleteTodo(t)">x</button>
+    </li>
+  } @empty {
+    <li class="list-group-item text-muted small">Aucun todo</li>
+  }
+</ul>
