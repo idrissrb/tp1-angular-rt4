@@ -1,0 +1,32 @@
+<h3>Exercice 4 : Mini Word</h3>
+
+<div class="row g-3 mb-3">
+  <div class="col-md-4">
+    <label class="form-label" for="color">Couleur</label>
+    <input id="color" type="color" class="form-control form-control-color" [(ngModel)]="color" />
+  </div>
+  <div class="col-md-4">
+    <label class="form-label" for="size">Taille (px)</label>
+    <input id="size" type="number" min="8" max="72" class="form-control" [(ngModel)]="size" />
+  </div>
+  <div class="col-md-4">
+    <label class="form-label" for="font">Police</label>
+    <select id="font" class="form-select" [(ngModel)]="font">
+      @for (f of fonts; track f) {
+        <option [value]="f">{{ f }}</option>
+      }
+    </select>
+  </div>
+</div>
+
+<p
+  class="border rounded p-3"
+  [ngStyle]="{
+    color: color(),
+    fontSize: size() + 'px',
+    fontFamily: font()
+  }"
+>
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus
+  tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor.
+</p>
